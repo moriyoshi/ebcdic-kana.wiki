@@ -180,6 +180,7 @@
 * IBM924
 
   * latin9をEBCDICにマッピングしたもの。
+  * [MIB:2090](https://www.iana.org/assignments/character-sets/character-sets.xhtml)
   * RFC1345では言及なし。
   * [EBCDIC 924](https://en.wikipedia.org/wiki/EBCDIC_924)
 
@@ -234,6 +235,37 @@
 
 * EBCDIC-US
   * [mib:2078](https://www.iana.org/assignments/character-sets/character-sets.xhtml)
+
+* IBM01140
+  * [mib:2091](https://www.iana.org/assignments/character-sets/character-sets.xhtml)
+  * IBM037
+* IBM01141
+  * [mib:2092](https://www.iana.org/assignments/character-sets/character-sets.xhtml)
+  * IBM273
+* IBM01142
+  * [mib:2093](https://www.iana.org/assignments/character-sets/character-sets.xhtml)
+  * IBM277
+* IBM01143
+  * [mib:2094](https://www.iana.org/assignments/character-sets/character-sets.xhtml)
+  * IBM278
+* IBM01144
+  * [mib:2095](https://www.iana.org/assignments/character-sets/character-sets.xhtml)
+  * IBM280
+* IBM01145
+  * [mib:2096](https://www.iana.org/assignments/character-sets/character-sets.xhtml)
+  * IBM284
+* IBM01146
+  * [mib:2097](https://www.iana.org/assignments/character-sets/character-sets.xhtml)
+  * IBM285
+* IBM01147
+  * [mib:2098](https://www.iana.org/assignments/character-sets/character-sets.xhtml)
+  * IBM297
+* IBM01148
+  * [mib:2099](https://www.iana.org/assignments/character-sets/character-sets.xhtml)
+  * IBM500
+* IBM01149
+  * [mib:2100](https://www.iana.org/assignments/character-sets/character-sets.xhtml)
+  * IBM871
 
 ## 日本語EBCDIC
 
