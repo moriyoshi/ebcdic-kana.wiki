@@ -24,14 +24,14 @@
 * IBM273
 
   * latin1をEBCDICにマッピングしたもの。
-  * ドイツ・オーストラリアで使われている。
+  * ドイツ・オーストラリアで使われている。 (使われている、というのは表現として語弊がある、詳細は後述)
   * [MIB:2030](https://www.iana.org/assignments/character-sets/character-sets.xhtml)
   * [RFC1345](https://tools.ietf.org/html/rfc1345)
   * [EBCDIC 273](https://en.wikipedia.org/wiki/EBCDIC_273)
 
 * IBM274
 
-  * latin1をEBCDICにマッピングしたもの。
+  * latin1をEBCDICにマッピングしたもの。 (使われている、というのは表現として語弊がある、詳細は後述)
   * ベルギーで使われている。
   * [MIB:2031](https://www.iana.org/assignments/character-sets/character-sets.xhtml)
   * [RFC1345](https://tools.ietf.org/html/rfc1345)
@@ -40,7 +40,7 @@
 * IBM275
 
   * latin1をEBCDICにマッピングしたもの。
-  * ブラジルで使われている。
+  * ブラジルで使われている。 (使われている、というのは表現として語弊がある、詳細は後述)
   * [MIB:2032](https://www.iana.org/assignments/character-sets/character-sets.xhtml)
   * [RFC1345](https://tools.ietf.org/html/rfc1345)
   * [EBCDIC 275](https://en.wikipedia.org/wiki/EBCDIC_275)
@@ -48,7 +48,7 @@
 * IBM277
 
   * latin1をEBCDICにマッピングしたもの。
-  * デンマーク・ノルウェーで使われている。
+  * デンマーク・ノルウェーで使われている。 (使われている、というのは表現として語弊がある、詳細は後述)
   * [MIB:2033](https://www.iana.org/assignments/character-sets/character-sets.xhtml)
   * [RFC1345](https://tools.ietf.org/html/rfc1345)
   * [EBCDIC 277](https://en.wikipedia.org/wiki/EBCDIC_277)
@@ -56,7 +56,7 @@
 * IBM278
 
   * latin1をEBCDICにマッピングしたもの。
-  * フィンランド・スウェーデンで使われている。
+  * フィンランド・スウェーデンで使われている。 (使われている、というのは表現として語弊がある、詳細は後述)
   * [MIB:2034](https://www.iana.org/assignments/character-sets/character-sets.xhtml)
   * [RFC1345](https://tools.ietf.org/html/rfc1345)
   * [EBCDIC 278](https://en.wikipedia.org/wiki/EBCDIC_278)
@@ -64,28 +64,32 @@
 * IBM280
 
   * latin1をEBCDICにマッピングしたもの。
-  * イタリアで使われている。
+  * イタリアで使われている。 (使われている、というのは表現として語弊がある、詳細は後述)
+  * [MIB:2035](https://www.iana.org/assignments/character-sets/character-sets.xhtml)
   * [RFC1345](https://tools.ietf.org/html/rfc1345)
   * [EBCDIC 280](https://en.wikipedia.org/wiki/EBCDIC_280)
 
 * IBM281
 
   * latin1をEBCDICにマッピングしたもの。
-  * 日本で使われている。
+  * 日本で使われている。 (使われている、というのは表現として語弊がある、詳細は後述)
+  * [MIB:2036](https://www.iana.org/assignments/character-sets/character-sets.xhtml)
   * [RFC1345](https://tools.ietf.org/html/rfc1345)
   * [EBCDIC 281](https://en.wikipedia.org/wiki/EBCDIC_281)
 
 * IBM284
 
   * latin1をEBCDICにマッピングしたもの。
-  * ラテンアメリカ・スペイン (ポルトガル?) で使われている。
+  * ラテンアメリカ (スペイン語圏) ・スペインで使われている。 (使われている、というのは表現として語弊がある、詳細は後述)
+  * [MIB:2037](https://www.iana.org/assignments/character-sets/character-sets.xhtml)
   * [RFC1345](https://tools.ietf.org/html/rfc1345)
   * [EBCDIC 284](https://en.wikipedia.org/wiki/EBCDIC_284)
 
 * IBM285
 
   * latin1をEBCDICにマッピングしたもの。
-  * イギリス・アイルランドで使われている。
+  * イギリス・アイルランドで使われている。 (使われている、というのは表現として語弊がある、詳細は後述)
+  * [MIB:2038](https://www.iana.org/assignments/character-sets/character-sets.xhtml)
   * [RFC1345](https://tools.ietf.org/html/rfc1345)
   * [EBCDIC 285](https://en.wikipedia.org/wiki/EBCDIC_285)
 
@@ -93,33 +97,90 @@
 
   * JISX0201をEBCDICにマッピングしたもの。
   * 日本で使われている。
+  * [MIB:2039](https://www.iana.org/assignments/character-sets/character-sets.xhtml)
   * [RFC1345](https://tools.ietf.org/html/rfc1345)
-  * [EBCDIC 285](https://en.wikipedia.org/wiki/EBCDIC_285)
+  * [EBCDIC 290](https://en.wikipedia.org/wiki/EBCDIC_290)
 
 * IBM297
 
   * latin1をEBCDICにマッピングしたもの。
   * フランスで使われている。
+  * [MIB:2040](https://www.iana.org/assignments/character-sets/character-sets.xhtml)
   * [RFC1345](https://tools.ietf.org/html/rfc1345)
   * [EBCDIC 297](https://en.wikipedia.org/wiki/EBCDIC_297)
+
+* IBM420
+
+  * latin6をEBCDICにマッピングしたもの。
+  * アラビア語圏で使われている。
+  * [MIB:2041](https://www.iana.org/assignments/character-sets/character-sets.xhtml)
+  * [RFC1345](https://tools.ietf.org/html/rfc1345)
+
+* IBM423
+
+  * latin7をEBCDICにマッピングしたもの。
+  * ギリシャで使われている。
+  * [MIB:2042](https://www.iana.org/assignments/character-sets/character-sets.xhtml)
+  * [RFC1345](https://tools.ietf.org/html/rfc1345)
+
+* IBM424
+
+  * latin8をEBCDICにマッピングしたもの。
+  * イスラエルで使われている。
+  * [MIB:2043](https://www.iana.org/assignments/character-sets/character-sets.xhtml)
+  * [RFC1345](https://tools.ietf.org/html/rfc1345)
 
 * IBM500
 
   * latin1をEBCDICにマッピングしたもの。
-  * フランスで使われている。
+  * [MIB:2044](https://www.iana.org/assignments/character-sets/character-sets.xhtml)
   * [RFC1345](https://tools.ietf.org/html/rfc1345)
   * [EBCDIC 500](https://en.wikipedia.org/wiki/EBCDIC_500)
+
+* IBM870
+
+  * latin2をEBCDICにマッピングしたもの。
+  * 東欧諸国の一部 (チェコ、ハンガリー、ポーランド、ルーマニア、クロアチア、スロバキア、スロベニア) で使われている。
+  * [MIB:2055](https://www.iana.org/assignments/character-sets/character-sets.xhtml)
+  * [RFC1345](https://tools.ietf.org/html/rfc1345)
+  * [EBCDIC 870](https://en.wikipedia.org/wiki/EBCDIC_870)
 
 * IBM871
 
   * latin1をEBCDICにマッピングしたもの。
   * アイスランドで使われている。
+  * [MIB:2056](https://www.iana.org/assignments/character-sets/character-sets.xhtml)
   * [RFC1345](https://tools.ietf.org/html/rfc1345)
   * [EBCDIC 871](https://en.wikipedia.org/wiki/EBCDIC_871)
+
+* IBM880
+
+  * latin5をEBCDICにマッピングしたもの。
+  * ロシア諸国・東欧諸国の一部で使われている。
+  * [MIB:2057](https://www.iana.org/assignments/character-sets/character-sets.xhtml)
+  * [RFC1345](https://tools.ietf.org/html/rfc1345)
+  * [EBCDIC 880](https://en.wikipedia.org/wiki/EBCDIC_880)
+
+
+* IBM905
+
+  * latin3をEBCDICにマッピングしたもの。
+  * トルコ語・ガリシア語・マルタ語 (とエスペラント) に使われている。
+  * [MIB:2061](https://www.iana.org/assignments/character-sets/character-sets.xhtml)
+  * [RFC1345](https://tools.ietf.org/html/rfc1345)
+  * [EBCDIC 905](https://en.wikipedia.org/wiki/EBCDIC_905)
+
+* IBM918
+
+  * latin6をEBCDICにマッピングしたもの。
+  * パキスタンおよびインドの一部でウルドゥー語の表記に使われている。
+  * [MIB:2062](https://www.iana.org/assignments/character-sets/character-sets.xhtml)
+  * [RFC1345](https://tools.ietf.org/html/rfc1345)
 
 * IBM924
 
   * latin9をEBCDICにマッピングしたもの。
+  * RFC1345では言及なし。
   * [EBCDIC 924](https://en.wikipedia.org/wiki/EBCDIC_924)
 
 * IBM1047
@@ -129,9 +190,50 @@
   * RFC1345では言及なし。
   * [EBCDIC 1047](https://en.wikipedia.org/wiki/EBCDIC_1047)
 
-500	1148	International
-1047	924	Open Systems (MVS C compiler)
+* EBCDIC-AT-DE
+  * [mib:2064](https://www.iana.org/assignments/character-sets/character-sets.xhtml)
 
+* EBCDIC-AT-DE-A
+  * [mib:2065](https://www.iana.org/assignments/character-sets/character-sets.xhtml)
+
+* EBCDIC-CA-FR
+  * [mib:2066](https://www.iana.org/assignments/character-sets/character-sets.xhtml)
+
+* EBCDIC-DK-NO
+  * [mib:2067](https://www.iana.org/assignments/character-sets/character-sets.xhtml)
+
+* EBCDIC-DK-NO-A
+  * [mib:2068](https://www.iana.org/assignments/character-sets/character-sets.xhtml)
+
+* EBCDIC-FI-SE
+  * [mib:2069](https://www.iana.org/assignments/character-sets/character-sets.xhtml)
+
+* EBCDIC-FI-SE-A
+  * [mib:2070](https://www.iana.org/assignments/character-sets/character-sets.xhtml)
+
+* EBCDIC-FR
+  * [mib:2071](https://www.iana.org/assignments/character-sets/character-sets.xhtml)
+
+* EBCDIC-IT
+  * [mib:2072](https://www.iana.org/assignments/character-sets/character-sets.xhtml)
+
+* EBCDIC-PT
+  * [mib:2073](https://www.iana.org/assignments/character-sets/character-sets.xhtml)
+
+* EBCDIC-ES
+  * [mib:2074](https://www.iana.org/assignments/character-sets/character-sets.xhtml)
+
+* EBCDIC-ES-A
+  * [mib:2075](https://www.iana.org/assignments/character-sets/character-sets.xhtml)
+
+* EBCDIC-ES-S
+  * [mib:2076](https://www.iana.org/assignments/character-sets/character-sets.xhtml)
+
+* EBCDIC-UK
+  * [mib:2077](https://www.iana.org/assignments/character-sets/character-sets.xhtml)
+
+* EBCDIC-US
+  * [mib:2078](https://www.iana.org/assignments/character-sets/character-sets.xhtml)
 
 ## 日本語EBCDIC
 
@@ -139,8 +241,6 @@
 * IBM-EBCDIC
 
 ## EBCDICとUnicodeのマッピング
-
-https://www.iana.org/assignments/character-sets/character-sets.xhtml
 
 * [IBM037](http://source.icu-project.org/repos/icu/data/trunk/charset/data/ucm/glibc-IBM037-2.1.2.ucm)
 * [IBM038](http://source.icu-project.org/repos/icu/data/trunk/charset/data/ucm/glibc-IBM038-2.1.2.ucm)
